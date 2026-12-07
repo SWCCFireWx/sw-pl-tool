@@ -2119,3 +2119,51 @@ date,psa,network,station_id,station,field,hour,value,reason,action
 2026-12-02,SW-12,RAWS,417103,THE BOWL,gust,00:38,133,outside 0–130,dropped
 2026-12-02,SW-12,RAWS,417103,THE BOWL,gust,17:38,104,over 75 mph; no station nearby gusted 52+ mph,dropped
 2026-12-02,SW-14N,ASOS/AWOS,ASOS:HOB,HOBBS/LEA CO. (HOB),wind,00:00,75,"spike: 18 the hour before, 15 the hour after",dropped
+2026-12-03,SW-06S,RAWS,21005,COLUMBINE,RH,,100,stuck at the same value for 24 hours,dropped
+2026-12-03,SW-06S,RAWS,21302,HOPKINS,RH,,100,stuck at the same value for 24 hours,dropped
+2026-12-03,SW-06S,RAWS,21207,RINCON,RH,,100,stuck at the same value for 24 hours,dropped
+2026-12-03,SW-06S,RAWS,21208,SCOUT CAMP,RH,,100,stuck at the same value for 24 hours,dropped
+2026-12-03,SW-07,RAWS,290801,TOWER,min RH,,43,33 away from the other stations' median (76),dropped
+2026-12-03,SW-07,RAWS,290307,WILD RIVERS,min RH,,44,32 away from the other stations' median (76),dropped
+2026-12-03,SW-10,RAWS,290210,TRUCHAS,min RH,,82,33 away from the other stations' median (49),dropped
+2026-12-03,SW-11,RAWS,291408,SANDIA LAB,gust,15:53,152,outside 0–130,dropped
+2026-12-03,SW-11,RAWS,291408,SANDIA LAB,gust,16:53,145,outside 0–130,dropped
+2026-12-03,SW-11,RAWS,291408,SANDIA LAB,gust,17:53,160,outside 0–130,dropped
+2026-12-03,SW-11,RAWS,291408,SANDIA LAB,gust,19:53,186,outside 0–130,dropped
+2026-12-03,SW-11,RAWS,291408,SANDIA LAB,gust,20:53,146,outside 0–130,dropped
+2026-12-03,SW-11,RAWS,291408,SANDIA LAB,gust,07:53,0,lower than the sustained wind (10 mph),dropped
+2026-12-03,SW-11,RAWS,291408,SANDIA LAB,gust,08:53,0,lower than the sustained wind (8 mph),dropped
+2026-12-03,SW-11,RAWS,291408,SANDIA LAB,gust,09:53,0,lower than the sustained wind (11 mph),dropped
+2026-12-03,SW-11,RAWS,291408,SANDIA LAB,gust,10:53,0,lower than the sustained wind (10 mph),dropped
+2026-12-03,SW-11,RAWS,291408,SANDIA LAB,gust,11:53,0,lower than the sustained wind (11 mph),dropped
+2026-12-03,SW-11,RAWS,291408,SANDIA LAB,gust,12:53,0,lower than the sustained wind (10 mph),dropped
+2026-12-03,SW-11,RAWS,291408,SANDIA LAB,gust,13:53,0,lower than the sustained wind (8 mph),dropped
+2026-12-03,SW-11,RAWS,291408,SANDIA LAB,gust,21:53,88,"over 75 mph, but backed up: 87 mph gust the hour after",kept – wind event
+2026-12-03,SW-11,RAWS,291408,SANDIA LAB,gust,22:53,87,"over 75 mph, but backed up: 88 mph gust the hour before",kept – wind event
+2026-12-03,SW-11,RAWS,291408,SANDIA LAB,gust,00:53,0,lower than the sustained wind (8 mph),dropped
+2026-12-03,SW-11,RAWS,291408,SANDIA LAB,gust,01:53,0,lower than the sustained wind (7 mph),dropped
+2026-12-03,SW-11,RAWS,291408,SANDIA LAB,gust,02:53,0,lower than the sustained wind (8 mph),dropped
+2026-12-03,SW-11,RAWS,291408,SANDIA LAB,gust,03:53,0,lower than the sustained wind (9 mph),dropped
+2026-12-03,SW-11,RAWS,291408,SANDIA LAB,gust,04:53,0,lower than the sustained wind (5 mph),dropped
+2026-12-03,SW-11,RAWS,291408,SANDIA LAB,gust,06:53,0,lower than the sustained wind (6 mph),dropped
+2026-12-03,SW-11,RAWS,291408,SANDIA LAB,max gust,21:53,88,"58 mph above the other stations, but backed up: 87 mph gust the hour after",kept – wind event
+2026-12-03,SW-12,RAWS,293004,COSMIC,min RH,,97,47 away from the other stations' median (50),dropped
+2026-12-03,SW-12,RAWS,417103,THE BOWL,gust,18:38,65,"far above the sustained wind (8 mph), but backed up: 58 mph gust the hour before",kept – wind event
+2026-12-03,SW-12,RAWS,417103,THE BOWL,gust,19:38,59,"far above the sustained wind (7 mph), but backed up: 65 mph gust the hour before",kept – wind event
+2026-12-03,SW-12,RAWS,417103,THE BOWL,gust,23:38,75,"far above the sustained wind (13 mph), but backed up: 54 mph gust the hour before",kept – wind event
+2026-12-03,SW-12,RAWS,417103,THE BOWL,gust,03:38,41,"far above the sustained wind (3 mph), but backed up: 56 mph gust the hour before",kept – wind event
+2026-12-04,SW-04,RAWS,290101,WASHINGTON PASS,min RH,,99,38 away from the other stations' median (61),dropped
+2026-12-04,SW-05,RAWS,20309,LIMESTONE CANYON,RH,,100,stuck at the same value for 24 hours,dropped
+2026-12-04,SW-05,RAWS,20221,PROMONTORY,RH,,100,stuck at the same value for 24 hours,dropped
+2026-12-04,SW-06N,ASOS/AWOS,ASOS:CHD,CHANDLER MUNICIPAL AIRPORT (CHD),wind,00:00,119,outside 0–80,dropped
+2026-12-04,SW-06S,RAWS,21005,COLUMBINE,RH,,100,stuck at the same value for 24 hours,dropped
+2026-12-04,SW-06S,RAWS,21207,RINCON,RH,,100,stuck at the same value for 24 hours,dropped
+2026-12-04,SW-06S,RAWS,21208,SCOUT CAMP,RH,,100,stuck at the same value for 24 hours,dropped
+2026-12-04,SW-12,RAWS,293004,COSMIC,min RH,,83,37 away from the other stations' median (46),dropped
+2026-12-04,SW-12,RAWS,417103,THE BOWL,gust,13:38,164,outside 0–130,dropped
+2026-12-05,SW-06S,RAWS,21005,COLUMBINE,min RH,,94,51 away from the other stations' median (44),dropped
+2026-12-05,SW-06S,RAWS,21207,RINCON,RH,,100,stuck at the same value for 24 hours,dropped
+2026-12-05,SW-06S,ASOS/AWOS,ASOS:RYN,TUCSON/RYAN FLD (RYN),wind,14:00,67,"spike: 6 the hour before, 8 the hour after",dropped
+2026-12-05,SW-12,RAWS,417103,THE BOWL,wind,22:38,86,outside 0–80,dropped
+2026-12-06,SW-06S,RAWS,21005,COLUMBINE,min RH,,67,31 away from the other stations' median (36),dropped
+2026-12-06,SW-06S,RAWS,21207,RINCON,min RH,,96,60 away from the other stations' median (36),dropped
