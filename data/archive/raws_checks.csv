@@ -2167,3 +2167,13 @@ date,psa,network,station_id,station,field,hour,value,reason,action
 2026-12-05,SW-12,RAWS,417103,THE BOWL,wind,22:38,86,outside 0–80,dropped
 2026-12-06,SW-06S,RAWS,21005,COLUMBINE,min RH,,67,31 away from the other stations' median (36),dropped
 2026-12-06,SW-06S,RAWS,21207,RINCON,min RH,,96,60 away from the other stations' median (36),dropped
+2026-12-08,SW-06S,ASOS/AWOS,ASOS:RYN,TUCSON/RYAN FLD (RYN),wind,19:00,86,outside 0–80,dropped
+2026-12-08,SW-11,RAWS,291408,SANDIA LAB,gust,15:53,166,outside 0–130,dropped
+2026-12-08,SW-11,RAWS,291408,SANDIA LAB,gust,07:53,0,lower than the sustained wind (3 mph),dropped
+2026-12-08,SW-11,RAWS,291408,SANDIA LAB,gust,08:53,0,lower than the sustained wind (4 mph),dropped
+2026-12-08,SW-11,RAWS,291408,SANDIA LAB,gust,09:53,0,lower than the sustained wind (4 mph),dropped
+2026-12-08,SW-11,RAWS,291408,SANDIA LAB,gust,11:53,0,lower than the sustained wind (4 mph),dropped
+2026-12-08,SW-11,RAWS,291408,SANDIA LAB,gust,12:53,0,lower than the sustained wind (4 mph),dropped
+2026-12-08,SW-11,RAWS,291408,SANDIA LAB,gust,13:53,0,lower than the sustained wind (5 mph),dropped
+2026-12-08,SW-11,RAWS,291408,SANDIA LAB,gust,23:53,58,"far above the sustained wind (2 mph), but backed up: RH jumped 24 points (outflow)",kept – wind event
+2026-12-08,SW-11,RAWS,291408,SANDIA LAB,max gust,23:53,58,"45 mph above the other stations, but backed up: RH jumped 24 points (outflow)",kept – wind event
