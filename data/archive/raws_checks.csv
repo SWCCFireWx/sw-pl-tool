@@ -2176,4 +2176,10 @@ date,psa,network,station_id,station,field,hour,value,reason,action
 2026-12-08,SW-11,RAWS,291408,SANDIA LAB,gust,12:53,0,lower than the sustained wind (4 mph),dropped
 2026-12-08,SW-11,RAWS,291408,SANDIA LAB,gust,13:53,0,lower than the sustained wind (5 mph),dropped
 2026-12-08,SW-11,RAWS,291408,SANDIA LAB,gust,23:53,58,"far above the sustained wind (2 mph), but backed up: RH jumped 24 points (outflow)",kept – wind event
+2026-12-08,SW-11,RAWS,291408,SANDIA LAB,gust,00:53,0,lower than the sustained wind (3 mph),dropped
+2026-12-08,SW-11,RAWS,291408,SANDIA LAB,gust,01:53,0,lower than the sustained wind (3 mph),dropped
+2026-12-08,SW-11,RAWS,291408,SANDIA LAB,gust,03:53,0,lower than the sustained wind (5 mph),dropped
+2026-12-08,SW-11,RAWS,291408,SANDIA LAB,gust,04:53,0,lower than the sustained wind (5 mph),dropped
+2026-12-08,SW-11,RAWS,291408,SANDIA LAB,gust,05:53,0,lower than the sustained wind (5 mph),dropped
+2026-12-08,SW-11,RAWS,291408,SANDIA LAB,gust,06:53,0,lower than the sustained wind (4 mph),dropped
 2026-12-08,SW-11,RAWS,291408,SANDIA LAB,max gust,23:53,58,"45 mph above the other stations, but backed up: RH jumped 24 points (outflow)",kept – wind event
