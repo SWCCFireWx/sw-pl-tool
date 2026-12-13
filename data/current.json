@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "meta": {
-  "asOf": "2026-12-12T10:58",
+  "asOf": "2026-12-12T22:36",
   "preparedBy": "",
   "notes": "Seeded from 2026_SWA_PL_Dashboard_V3_SHOULDER_SEASON_MASTER.xlsx",
-  "source": "automated pull 2026-12-12T10:58"
+  "source": "automated pull 2026-12-12T22:36"
  },
  "preset": "shoulder",
  "weights": {
@@ -18,12 +18,12 @@
   "rating": "Low",
   "complex": 0,
   "t3": 1,
-  "updated": "2026-12-12T10:58",
+  "updated": "2026-12-12T22:35",
   "escapes": 1,
   "escapeList": [
    "Marsh 2"
   ],
-  "fetchedAt": "2026-12-12T10:58",
+  "fetchedAt": "2026-12-12T22:35",
   "source": "WFIGS active incidents (auto)",
   "incidents": [
    {
@@ -32,10 +32,10 @@
     "basis": "acres",
     "complexity": "Type 4 Incident",
     "psa": "SW-03",
-    "fuel": "",
+    "fuel": "Brush (2 feet)",
     "largeAt": 300,
     "acres": 900,
-    "contained": "",
+    "contained": 0,
     "discovered": "2026-12-11"
    }
   ],
@@ -211,7 +211,7 @@
    "remarks": ""
   }
  ],
- "imtsUpdated": "2026-12-12T10:58",
+ "imtsUpdated": "2026-12-12T22:35",
  "crews": [
   {
    "name": "Aravaipa",
@@ -475,7 +475,7 @@
   }
  ],
  "ooaCrews": [],
- "crewsUpdated": "2026-12-12T10:58",
+ "crewsUpdated": "2026-12-12T22:35",
  "outlook": {
   "startDate": "2026-12-12",
   "values": {
@@ -617,7 +617,7 @@
   },
   "updated": "2026-12-12",
   "source": "NPSG 7-Day (auto)",
-  "fetchedAt": "2026-12-12T10:58",
+  "fetchedAt": "2026-12-12T22:35",
   "missing": []
  },
  "danger": {
@@ -1090,17 +1090,17 @@
    }
   ],
   "source": "FEMS NFDR daily summary (auto)",
-  "fetchedAt": "2026-12-12T10:58",
+  "fetchedAt": "2026-12-12T22:36",
   "breakpoints": "data/erc_bi_breakpoints.csv"
  },
  "imtsSource": {
   "source": "SWCC SharePoint (auto)",
-  "fetchedAt": "2026-12-12T10:58",
+  "fetchedAt": "2026-12-12T22:35",
   "lastUpdate": "0700 12/10/2026 DH"
  },
  "crewsSource": {
   "source": "SWCC SharePoint (auto)",
-  "fetchedAt": "2026-12-12T10:58",
+  "fetchedAt": "2026-12-12T22:35",
   "lastUpdate": "11/12/2026 07:00",
   "ooaLastUpdate": "11/12/2026 07:00",
   "t2iaLastUpdate": "11/12/2026 07:00",
@@ -1309,7 +1309,7 @@
   ],
   "placedByPsa": true,
   "layer": "https://services3.arcgis.com/T4QMspbfLg3qTGWY/arcgis/rest/services/WFIGS_Incident_Locations_YearToDate/FeatureServer/0",
-  "fetchedAt": "2026-12-12T10:58",
+  "fetchedAt": "2026-12-12T22:35",
   "source": "WFIGS incident locations (auto)"
  },
  "raws": {
@@ -4078,7 +4078,7 @@
   ],
   "asosError": "",
   "source": "FEMS RAWS + IEM ASOS/AWOS observations (auto, quality-checked)",
-  "fetchedAt": "2026-12-12T10:58"
+  "fetchedAt": "2026-12-12T22:36"
  },
  "femsNfdr": {
   "date": "2026-12-11",
@@ -4658,61 +4658,61 @@
    }
   ],
   "source": "FEMS NFDRS observations (auto)",
-  "fetchedAt": "2026-12-12T10:58"
+  "fetchedAt": "2026-12-12T22:36"
  },
  "health": {
-  "run": "2026-12-12T10:58",
+  "run": "2026-12-12T22:35",
   "trigger": "schedule",
   "steps": {
    "7-Day outlook": {
     "ok": true,
-    "at": "2026-12-12T10:58",
-    "secs": 2
+    "at": "2026-12-12T22:35",
+    "secs": 1
    },
    "Crews (SharePoint)": {
     "ok": true,
-    "at": "2026-12-12T10:58",
-    "secs": 1
+    "at": "2026-12-12T22:35",
+    "secs": 0
    },
    "IMTs (SharePoint)": {
     "ok": true,
-    "at": "2026-12-12T10:58",
+    "at": "2026-12-12T22:35",
     "secs": 0
    },
    "Fire Activity (WFIGS active incidents)": {
     "ok": true,
-    "at": "2026-12-12T10:58",
+    "at": "2026-12-12T22:35",
     "secs": 0
    },
    "Fire starts (WFIGS)": {
     "ok": true,
-    "at": "2026-12-12T10:58",
+    "at": "2026-12-12T22:35",
     "secs": 0
    },
    "RAWS + ASOS/AWOS weather obs": {
     "ok": true,
-    "at": "2026-12-12T10:58",
-    "secs": 22
+    "at": "2026-12-12T22:36",
+    "secs": 23
    },
    "FEMS ERC/BI (fuel model Y)": {
     "ok": true,
-    "at": "2026-12-12T10:58",
-    "secs": 1
+    "at": "2026-12-12T22:36",
+    "secs": 0
    },
    "PSA ERCy/BI (FEMS daily summary, 40 stations)": {
     "ok": true,
-    "at": "2026-12-12T10:58",
+    "at": "2026-12-12T22:36",
     "secs": 0
    },
    "FEMS forecast ERC/BI (next 6 days)": {
     "ok": true,
-    "at": "2026-12-12T10:58",
+    "at": "2026-12-12T22:36",
     "secs": 0
    },
    "Actual SW PL (NICC / SWCC)": {
     "ok": true,
-    "at": "2026-12-12T10:58",
-    "secs": 1
+    "at": "2026-12-12T22:36",
+    "secs": 0
    },
    "Filling in ERC/BI since 2026-01-01": {
     "ok": true,
@@ -4729,7 +4729,7 @@
    "ercy": 0,
    "weather": 0,
    "from": "2026-01-01",
-   "checked": "2026-12-12T10:58"
+   "checked": "2026-12-12T22:36"
   },
   "backfillGaveUp": {
    "ercy": [],
@@ -5760,7 +5760,7 @@
   "date": "2026-12-12",
   "asOf": "",
   "source": "SWCC published PL list, carried forward",
-  "checkedAt": "2026-12-12T10:58",
+  "checkedAt": "2026-12-12T22:36",
   "carried": true,
   "carriedFrom": "2026-11-16",
   "note": "NICC: the GACC Preparedness Levels table is empty today; SWCC: no number under the Preparedness Level header"
@@ -5771,7 +5771,7 @@
   "breakpoints": "data/erc_bi_breakpoints.csv"
  },
  "forecast": {
-  "issued": "2026-12-12T10:58",
+  "issued": "2026-12-12T22:36",
   "criteria": {
    "label": "2026-11-19-orig",
    "fingerprint": "9157af5b"
@@ -5917,6 +5917,6 @@
   "since": "2026-11-19T10:43",
   "pending": null,
   "calculated": 1,
-  "checked": "2026-12-12T10:58"
+  "checked": "2026-12-12T22:36"
  }
 }
